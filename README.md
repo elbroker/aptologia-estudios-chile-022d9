@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (2318 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (2319 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-022d9/
 
@@ -1215,6 +1215,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Concón (Chile) vs Ezeiza (Argentina): Concón (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-ezeiza-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-ezeiza-ar> |
 | [Venta en Concón (Chile) vs Fernando de la Mora (Paraguay): Concón (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-fernando-de-la-mora-py.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-fernando-de-la-mora-py> |
 | [Venta en Concón (Chile) vs Fundão (Portugal): Concón (Chile) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-fundao-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-fundao-pt> |
+| [Venta en Concón (Chile) vs Godoy Cruz (Argentina): Concón (Chile) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-godoy-cruz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-godoy-cruz-ar> |
 | [Venta en Concón (Chile) vs Gravataí (Brasil): Concón (Chile) es 4,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-gravatai-br.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-gravatai-br> |
 | [Venta en Concón (Chile) vs Grenoble (Francia): Concón (Chile) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-grenoble-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-grenoble-fr> |
 | [Venta en Concón (Chile) vs Grândola (Portugal): Grândola (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-concon-cl-vs-grandola-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-grandola-pt> |
