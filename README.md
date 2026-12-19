@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (2199 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (2200 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-022d9/
 
@@ -1419,6 +1419,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Iquique (Chile) vs Mérignac (Francia): Mérignac (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-merignac-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-merignac-fr> |
 | [Venta en Iquique (Chile) vs Nanaimo (Canadá): Nanaimo (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-nanaimo-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-nanaimo-ca> |
 | [Venta en Iquique (Chile) vs Nantes (Francia): Nantes (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-nantes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-nantes-fr> |
+| [Venta en Iquique (Chile) vs Narbonne (Francia): Narbonne (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-narbonne-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-narbonne-fr> |
 | [Venta en Iquique (Chile) vs Nazaré (Portugal): Nazaré (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-nazare-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-nazare-pt> |
 | [Venta en Iquique (Chile) vs Necochea (Argentina): Iquique (Chile) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-necochea-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-necochea-ar> |
 | [Venta en Iquique (Chile) vs Neuquén (Argentina): Iquique (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-022d9/comparar-venta-iquique-cl-vs-neuquen-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-iquique-cl-vs-neuquen-ar> |
